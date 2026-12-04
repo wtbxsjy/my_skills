@@ -1,7 +1,7 @@
 ---
 name: pre-submission-reviewer
 description: "Pre-submission review of a technical paper across logic, writing details, grammar, LaTeX and figures with CRITICAL/MAJOR/MINOR severity; flags AI-tone words and em-dash misuse. Use for 'review/audit/proofread this paper' or near a deadline."
-license: CC-BY-4.0
+license: CC-BY-NC-SA-4.0
 ---
 
 # Pre-Submission Reviewer

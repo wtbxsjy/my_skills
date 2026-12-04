@@ -1,7 +1,7 @@
 ---
 name: idea-evaluator
 description: "Evaluate a draft research idea on Higher/Faster/Stronger/Cheaper/Broader, lifecycle and capability fit, paradigm-shift probe and fatal-flaw audit; reviewer-style verdict. Use for 'evaluate/score this idea', feasibility, novelty check, or before fixing paper scope."
-license: CC-BY-4.0
+license: CC-BY-NC-SA-4.0
 ---
 
 # Idea Evaluator

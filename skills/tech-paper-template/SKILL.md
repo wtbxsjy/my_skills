@@ -1,7 +1,7 @@
 ---
 name: tech-paper-template
 description: "Plan a technical paper's logical skeleton with a thinking-template table (background, limitations, key idea, challenges, modules, contributions) and a four-point consistency check. Use when brainstorming a paper or planning before drafting."
-license: CC-BY-4.0
+license: CC-BY-NC-SA-4.0
 ---
 
 # Tech Paper Template

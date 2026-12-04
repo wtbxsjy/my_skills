@@ -1,7 +1,7 @@
 ---
 name: vibe-research-workflow
 description: "Guide AI-assisted research (Vibe Coding, Vibe Figure, Vibe Writing): you keep academic judgment, AI does the mechanical work; recommends tools (Cursor, Claude Code, Codex, Figma, Gemini). Use for 'how to use AI for research' or which AI tool to pick."
-license: CC-BY-4.0
+license: CC-BY-NC-SA-4.0
 ---
 
 # Vibe Research Workflow

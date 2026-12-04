@@ -1,7 +1,7 @@
 ---
 name: benchmark-paper-template
 description: "Structure a Benchmark/Evaluation paper with the five-pillar framework (gap, construction pipeline, evaluation, findings, optional method): completeness audit, Introduction logic chain, Section 2-7 skeleton. Use when writing or checking a benchmark paper."
-license: CC-BY-4.0
+license: CC-BY-NC-SA-4.0
 ---
 
 # Benchmark Paper Template

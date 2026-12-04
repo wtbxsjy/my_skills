@@ -1,7 +1,7 @@
 ---
 name: figure-designer
 description: "Design the three core paper figures, Motivated Example (Fig. 1), Solution Overview, Experimental Results: pick paradigm, layout, labels and tool, then audit quality. Use for 'design/draw Figure 1', chart choice, figure tools, or an unprofessional-looking figure."
-license: CC-BY-4.0
+license: CC-BY-NC-SA-4.0
 ---
 
 # Figure Designer

@@ -2,7 +2,7 @@
 name: ppt-master
 description: "Build editable PPTX decks: generate or reconstruct slides, reusable Brand/Style/Layout/Deck workspaces, fill native templates, beautify finished decks, add narration or self-running video. Triggers: PPTX, slide deck, courseware."
 metadata:
-  version: "6.9.0"
+  version: "6.10.1"
   copyright: "Copyright (c) 2025-2026 Hugo He"
   license: "MIT"
   official_repository: "https://github.com/hugohe3/ppt-master"
