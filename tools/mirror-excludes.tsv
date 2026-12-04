@@ -1,0 +1,18 @@
+# mirror-excludes.tsv — update-skills.sh 的镜像排除表
+#
+# 两列，<TAB> 分隔：
+#   dest        仓库内技能目录，如 skills/fireworks-tech-graph
+#   相对路径     该目录内要排除的路径（相对 dest），如 skills/fireworks-tech-graph
+#
+# 语义：同步时用 rsync --exclude 跳过这些路径，同步后如果旧树里还在就删掉。
+# 同名目录不会被上游的 rsync --delete 清走（被 --exclude 保护），所以脚本要补一刀 rm。
+#
+# 用途：上游仓库自带「自嵌套副本」或体积巨大但对 agent 无用的产物，
+# 整仓镜像（srcpath=.）会把它们一起搬进来，白占体积、每次同步还得跟一遍。
+#
+# 判断标准：被排除的路径必须是 dest 内其他文件的真子集（删了不丢内容），
+# 且不应被 SKILL.md 引用（README 里的安装说明除外）。
+
+# 该仓库根目录是技能本体，其 skills/ 下是给自己 CLI 用的自嵌套发布副本（149 文件 / 11 MB，
+# 全部内容在根目录都有），整仓镜像时排除掉。
+skills/fireworks-tech-graph	skills

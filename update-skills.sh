@@ -89,13 +89,30 @@ for i in "${!DEST[@]}"; do
     continue
   fi
 
+  # 镜像排除项（tools/mirror-excludes.tsv）：上游自带的自嵌套副本等，同步时跳过、同步后确保不在
+  EXCL_ARGS=(); EXCL_PATHS=()
+  if [[ -f "$ROOT/tools/mirror-excludes.tsv" ]]; then
+    while IFS=$'\t' read -r edest erel; do
+      [[ -z "$edest" || "$edest" == \#* || "$edest" != "$dest" || -z "$erel" ]] && continue
+      EXCL_ARGS+=("--exclude=$erel")
+      EXCL_PATHS+=("$erel")
+    done < "$ROOT/tools/mirror-excludes.tsv"
+  fi
+
   if command -v rsync >/dev/null 2>&1; then
-    rsync -a --delete --exclude='.git' "$src/" "$abs_dest/"
+    rsync -a --delete --exclude='.git' ${EXCL_ARGS[@]+"${EXCL_ARGS[@]}"} "$src/" "$abs_dest/"
   else
     rm -rf "$abs_dest"
     cp -a "$src" "$abs_dest"
     rm -rf "$abs_dest/.git"
   fi
+  # rsync --delete 不会删掉被 --exclude 保护的路径，所以旧树里的排除项要单独清掉
+  for rel in ${EXCL_PATHS[@]+"${EXCL_PATHS[@]}"}; do
+    if [[ -e "$abs_dest/$rel" ]]; then
+      rm -rf "${abs_dest:?}/$rel"
+      echo "  [排除] $dest/$rel"
+    fi
+  done
   echo "  [更新] $dest <- $repo:$branch/$srcpath"
   UPDATED+=("$dest")
   count_updated=$((count_updated + 1))
