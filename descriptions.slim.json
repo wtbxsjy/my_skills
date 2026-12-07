@@ -40,6 +40,10 @@
    "orig": "76cb80a88ae7b26d",
    "slim": "Rebuild reference images (research figures, architecture diagrams, slides, UI screenshots) into editable Draw.io `.drawio` XML with rendered previews; supports batch manifests. Use to turn an image or image folder into Draw.io."
   },
+  "skills/eli5": {
+   "orig": "d4efb637eafc7433",
+   "slim": "Explain any topic, code, concept or error at the audience's level — kids, managers, engineers, parents. Use for ELI5, explain like I am, break this down for, dumb it down, simplify this for, or explain X to my boss / mom / wife / 5th grader."
+  },
   "skills/figure-designer": {
    "orig": "90e7ced2be9533fd",
    "slim": "Design the three core paper figures, Motivated Example (Fig. 1), Solution Overview, Experimental Results: pick paradigm, layout, labels and tool, then audit quality. Use for 'design/draw Figure 1', chart choice, figure tools, or an unprofessional-looking figure."

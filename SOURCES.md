@@ -638,6 +638,12 @@
 |---|---|---|---|
 | `skills/r-mizu` | `main` | `inst/skills/r-mizu` | R 同机异步/并行共享内存（mizu 包自带原生 skill，MIT） |
 
+### https://github.com/wtbxsjy/ELI5
+
+| 本仓库目录 | 上游分支 | 上游路径 | 备注 |
+|---|---|---|---|
+| `skills/eli5` | `main` | `skills/eli5` | MIT；单文件 skill（SKILL.md），上游 eli5-workspace/ 为评测工具不入库 |
+
 ## 自定义 Skill（无公开源，不参与自动更新）
 
 | Skill | 说明 |

@@ -170,7 +170,7 @@ bash setup.sh        # Linux / macOS（Windows 用 setup.ps1）
 | [**pr-create**](https://github.com/posit-dev/skills/tree/main/github/pr-create) | Create a pull request from current changes, watch GitHub CI and debug failures until it passes; stops when CI is green and returns the PR link.... | posit-dev/skills |
 | [**pr-threads-address**](https://github.com/posit-dev/skills/tree/main/github/pr-threads-address) | Address PR review feedback by systematically working through every unresolved PR review thread on the current branch's PR - analyze each comment,... | posit-dev/skills |
 | [**pr-threads-resolve**](https://github.com/posit-dev/skills/tree/main/github/pr-threads-resolve) | Bulk resolve unresolved PR review threads on the current branch’s PR — typically after threads have been addressed manually or via /pr-threads-address | posit-dev/skills |
-| [**rust-skills**](https://github.com/leonardomso/rust-skills) | Comprehensive Rust coding guidelines with 265 rules across 26 categories. Use when writing, reviewing, or refactoring Rust code. Covers ownership,... | leonardomso/rust-skills |
+| [**rust-skills**](https://github.com/leonardomso/rust-skills) | Rust rules for writing, reviewing, and refactoring Rust code. Use when editing .rs files or Cargo.toml, fixing borrow-checker, lifetime,... | leonardomso/rust-skills |
 | [**scientific-problem-selection**](https://github.com/anthropics/knowledge-work-plugins/tree/main/bio-research/skills/scientific-problem-selection) | Help scientists pick and pressure-test research problems: pitch a new idea, work through a stuck project, evaluate risks,... | anthropics/knowledge-work-plugins |
 | [**session-report**](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report/skills/session-report) | Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills,... | anthropics/claude-plugins-official |
 | [**start**](https://github.com/anthropics/knowledge-work-plugins/tree/main/bio-research/skills/start) | Set up your bio-research environment and explore available tools. Use when first getting oriented with the plugin, checking which literature,... | anthropics/knowledge-work-plugins |
@@ -433,7 +433,7 @@ bash setup.sh        # Linux / macOS（Windows 用 setup.ps1）
 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design) | Create branded architecture, flow, sequence, ER, timeline, org-chart, Sankey, Wardley and service-blueprint diagrams (40+ types) as HTML/SVG/PNG,... | cathrynlavery/diagram-design |
 | [**drawio-reconstruction**](https://github.com/HKUSTDial/Supervisor-Skills/tree/main/skills/drawio-reconstruction) | Rebuild reference images (research figures, architecture diagrams, slides,... | HKUSTDial/Supervisor-Skills |
 | [**excalidraw-diagram-generator**](https://github.com/github/awesome-copilot/tree/main/skills/excalidraw-diagram-generator) | Generate Excalidraw diagrams from natural language descriptions. Use when asked to "create a diagram", "make a flowchart", "visualize a process",... | github/awesome-copilot |
-| [**fireworks-tech-graph**](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | Create precise SVG technical diagrams, export PNG or offline HTML, and animate supported semantic SVGs to GIF. Use for architecture, UML, agent,... | yizhiyanhua-ai/fireworks-tech-graph |
+| [**fireworks-tech-graph**](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | Create precise SVG technical diagrams, export PNG or offline HTML, and animate supported semantic SVGs to GIF.... | yizhiyanhua-ai/fireworks-tech-graph |
 | [**ggplot2-pub**](https://github.com/zhjx19/ggplot2-pub) | 出版级 ggplot2 图表：在 R 中生成、修复或审查达到论文/报告出版标准的统计图。 当用户要求画图、作图、出图、生成图表、论文 figure、按审稿意见改图（字太小/标签重叠/配色乱）、 或用 ggsave 导出图片时使用。... | zhjx19/ggplot2-pub |
 | [**lieflat-charts**](https://github.com/larashero3-dotcom/lieflat-charts) | 一套模板驱动的数据可视化、PPT 演示与整页报告生成 skill，既能严格从 Lupi、Basics、Glance、Maps 与 Interactive gallery 的真实实现生成 HTML 图表，也能从 Presentation Mode 生成 HTML/PDF 演示，或从报告模板生成整... | larashero3-dotcom/lieflat-charts |
 
@@ -468,6 +468,7 @@ bash setup.sh        # Linux / macOS（Windows 用 setup.ps1）
 | [**paper-help**](https://github.com/cabbage2000-lab/paper-tutor-skills/tree/main/skills/paper-help) | 学术辅导的起步与导航入口。用户不知道从哪里开始、想了解套件能力、创建科研目录、查看研究进度或排查运行环境时使用；明确的研究、写作、检查和投稿任务转入相应入口。 | cabbage2000-lab/paper-tutor-skills |
 | [**paper-import**](https://github.com/cabbage2000-lab/paper-tutor-skills/tree/main/skills/paper-import) |  | cabbage2000-lab/paper-tutor-skills |
 | [**paper-init**](https://github.com/cabbage2000-lab/paper-tutor-skills/tree/main/skills/paper-init) |  | cabbage2000-lab/paper-tutor-skills |
+| [**paper-knowledge-online**](https://github.com/wtbxsjy/paper-knowledge/tree/main/skills/paper-knowledge-online) | Verify and convert paper references (DOI/arXiv/PMID or title) into checked metadata and full-text Markdown: two-source metadata check,... | wtbxsjy/paper-knowledge |
 | [**paper-logic**](https://github.com/cabbage2000-lab/paper-tutor-skills/tree/main/skills/paper-logic) |  | cabbage2000-lab/paper-tutor-skills |
 | [**paper-method**](https://github.com/cabbage2000-lab/paper-tutor-skills/tree/main/skills/paper-method) |  | cabbage2000-lab/paper-tutor-skills |
 | [**paper-outline**](https://github.com/cabbage2000-lab/paper-tutor-skills/tree/main/skills/paper-outline) |  | cabbage2000-lab/paper-tutor-skills |
@@ -531,6 +532,7 @@ bash setup.sh        # Linux / macOS（Windows 用 setup.ps1）
 
 | Skill | 描述 | 来源 |
 |---|---|---|
+| [**eli5**](https://github.com/wtbxsjy/ELI5/tree/main/skills/eli5) | Explain any topic, code, concept or error at the audience's level — kids, managers, engineers, parents. Use for ELI5, explain like I am,... | wtbxsjy/ELI5 |
 | [**find-skills**](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...",... | vercel-labs/skills |
 | [**score**](https://github.com/getkrafter/resume-toolkit/tree/master/skills/score) | Score a resume for quality and ATS keyword match. With a JD, also performs gap analysis and keyword tailoring.... | getkrafter/resume-toolkit |
 | [**skill-creator**](https://github.com/anthropics/skills/tree/main/skills/skill-creator) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit,... | anthropics/skills |
@@ -547,7 +549,6 @@ bash setup.sh        # Linux / macOS（Windows 用 setup.ps1）
 | [**writing-rules**](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/hookify/skills/writing-rules) | This skill should be used when the user asks to "create a hookify rule", "write a hook rule", "configure hookify", "add a hookify rule",... | anthropics/claude-plugins-official |
 | [**session-report**](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report/skills/session-report) | Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills,... | anthropics/claude-plugins-official |
 | [**skill-creator**](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator/skills/skill-creator) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit,... | anthropics/claude-plugins-official |
-| [**paper-knowledge-online**](https://github.com/wtbxsjy/paper-knowledge/tree/main/skills/paper-knowledge-online) | Verify and convert paper references (DOI/arXiv/PMID or title) into checked metadata and full-text Markdown: two-source metadata check,... | wtbxsjy/paper-knowledge |
 
 ### 自定义 Skills（无公开源）
 
