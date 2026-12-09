@@ -28,6 +28,7 @@
   - [图表 / 可视化](#图表-可视化)
   - [文档 / 办公](#文档-办公)
   - [学术写作 / 文献综述](#学术写作-文献综述)
+  - [医学研究 Agent Skills（medsci-skills）](#医学研究-agent-skillsmedsci-skills)
   - [知识管理 / Obsidian](#知识管理-obsidian)
   - [个人技能集（ljg-*）](#个人技能集ljg-)
   - [Meta / 效率工具](#meta-效率工具)
@@ -431,11 +432,9 @@ bash setup.sh        # Linux / macOS（Windows 用 setup.ps1）
 |---|---|---|
 | [**architecture-diagram-generator**](https://github.com/Cocoon-AI/architecture-diagram-generator/tree/main/architecture-diagram) | Create polished dark-themed architecture diagrams as self-contained HTML+SVG files. Use when the user asks for system, infrastructure, cloud,... | Cocoon-AI/architecture-diagram-generator |
 | [**diagram-design**](https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design) | Create branded architecture, flow, sequence, ER, timeline, org-chart, Sankey, Wardley and service-blueprint diagrams (40+ types) as HTML/SVG/PNG,... | cathrynlavery/diagram-design |
-| [**drawio-reconstruction**](https://github.com/HKUSTDial/Supervisor-Skills/tree/main/skills/drawio-reconstruction) | Rebuild reference images (research figures, architecture diagrams, slides,... | HKUSTDial/Supervisor-Skills |
 | [**excalidraw-diagram-generator**](https://github.com/github/awesome-copilot/tree/main/skills/excalidraw-diagram-generator) | Generate Excalidraw diagrams from natural language descriptions. Use when asked to "create a diagram", "make a flowchart", "visualize a process",... | github/awesome-copilot |
 | [**fireworks-tech-graph**](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | Create precise SVG technical diagrams, export PNG or offline HTML, and animate supported semantic SVGs to GIF.... | yizhiyanhua-ai/fireworks-tech-graph |
 | [**ggplot2-pub**](https://github.com/zhjx19/ggplot2-pub) | 出版级 ggplot2 图表：在 R 中生成、修复或审查达到论文/报告出版标准的统计图。 当用户要求画图、作图、出图、生成图表、论文 figure、按审稿意见改图（字太小/标签重叠/配色乱）、 或用 ggsave 导出图片时使用。... | zhjx19/ggplot2-pub |
-| [**lieflat-charts**](https://github.com/larashero3-dotcom/lieflat-charts) | 一套模板驱动的数据可视化、PPT 演示与整页报告生成 skill，既能严格从 Lupi、Basics、Glance、Maps 与 Interactive gallery 的真实实现生成 HTML 图表，也能从 Presentation Mode 生成 HTML/PDF 演示，或从报告模板生成整... | larashero3-dotcom/lieflat-charts |
 
 ### 文档 / 办公
 
@@ -489,6 +488,73 @@ bash setup.sh        # Linux / macOS（Windows 用 setup.ps1）
 | [**rebuttal-guidance**](https://github.com/HKUSTDial/Supervisor-Skills/tree/main/skills/rebuttal-guidance) | Peer-review rebuttal guidance, not full rebuttal prose: match the reviewer's mindset, recommend a strategy,... | HKUSTDial/Supervisor-Skills |
 | [**tech-paper-template**](https://github.com/HKUSTDial/Supervisor-Skills/tree/main/skills/tech-paper-template) | Plan a technical paper's logical skeleton with a thinking-template table (background, limitations, key idea, challenges, modules,... | HKUSTDial/Supervisor-Skills |
 | [**vibe-research-workflow**](https://github.com/HKUSTDial/Supervisor-Skills/tree/main/skills/vibe-research-workflow) | Guide AI-assisted research (Vibe Coding, Vibe Figure, Vibe Writing): you keep academic judgment,... | HKUSTDial/Supervisor-Skills |
+
+### 医学研究 Agent Skills（medsci-skills）
+
+| Skill | 描述 | 来源 |
+|---|---|---|
+| [**academic-aio**](https://github.com/Aperivue/medsci-skills/tree/main/skills/academic-aio) | Use when a medical AI paper should be found and cited by AI search engines and RAG tools. Optimizes the title, abstract, summary box (Key Points,... | Aperivue/medsci-skills |
+| [**add-journal**](https://github.com/Aperivue/medsci-skills/tree/main/skills/add-journal) | Use when a target journal has no profile yet. Reads the journal's author guidelines and writes a detailed /write-paper profile plus a compact /find... | Aperivue/medsci-skills |
+| [**analyze-stats**](https://github.com/Aperivue/medsci-skills/tree/main/skills/analyze-stats) | Use when data needs statistical analysis. Runs reproducible Python/R code for Table 1, diagnostic accuracy, agreement, regression, survival,... | Aperivue/medsci-skills |
+| [**architecture-zoo**](https://github.com/Aperivue/medsci-skills/tree/main/skills/architecture-zoo) | Renamed to /model-selection in v6 (removed in v7). | Aperivue/medsci-skills |
+| [**author-strategy**](https://github.com/Aperivue/medsci-skills/tree/main/skills/author-strategy) | Use when analyzing a researcher's publication record from PubMed. Fetches an author's papers, classifies study types and author position,... | Aperivue/medsci-skills |
+| [**batch-cohort**](https://github.com/Aperivue/medsci-skills/tree/main/skills/batch-cohort) | Use when one validated cohort analysis must be repeated across many exposure/outcome pairs.... | Aperivue/medsci-skills |
+| [**calc-sample-size**](https://github.com/Aperivue/medsci-skills/tree/main/skills/calc-sample-size) | Use when planning how many patients or cases a study needs before data collection (power analysis, IRB justification).... | Aperivue/medsci-skills |
+| [**check-reporting**](https://github.com/Aperivue/medsci-skills/tree/main/skills/check-reporting) | Use when auditing a manuscript item by item against a reporting guideline or risk-of-bias tool.... | Aperivue/medsci-skills |
+| [**clean-data**](https://github.com/Aperivue/medsci-skills/tree/main/skills/clean-data) | Use when a clinical CSV/Excel dataset needs profiling and cleaning before analysis (missing values, outliers, duplicates, type mismatches).... | Aperivue/medsci-skills |
+| [**contribute**](https://github.com/Aperivue/medsci-skills/tree/main/skills/contribute) | Use when sending local changes back to the project (an added journal profile, a fixed checklist item,... | Aperivue/medsci-skills |
+| [**cross-national**](https://github.com/Aperivue/medsci-skills/tree/main/skills/cross-national) | Use when comparing an exposure-outcome association across countries with parallel national surveys (KNHANES, NHANES, CHNS). Harmonizes variables,... | Aperivue/medsci-skills |
+| [**define-variables**](https://github.com/Aperivue/medsci-skills/tree/main/skills/define-variables) | Use when exposure, outcome, covariate or eligibility definitions and cutoffs need a citable basis before the protocol.... | Aperivue/medsci-skills |
+| [**deidentify**](https://github.com/Aperivue/medsci-skills/tree/main/skills/deidentify) | Use when clinical data may contain PHI and must be de-identified before any LLM-assisted analysis.... | Aperivue/medsci-skills |
+| [**design-ai-benchmarking**](https://github.com/Aperivue/medsci-skills/tree/main/skills/design-ai-benchmarking) | Use when designing a study that benchmarks AI systems against a human-expert panel, before data collection. Plans the arms,... | Aperivue/medsci-skills |
+| [**design-study**](https://github.com/Aperivue/medsci-skills/tree/main/skills/design-study) | Use when checking a radiology or medical AI study design before drafting or submission. Reviews the analysis unit, cohort logic, leakage risks,... | Aperivue/medsci-skills |
+| [**explainability**](https://github.com/Aperivue/medsci-skills/tree/main/skills/explainability) | Renamed to /model-assessment in v6 (removed in v7). | Aperivue/medsci-skills |
+| [**fill-icmje-coi**](https://github.com/Aperivue/medsci-skills/tree/main/skills/fill-icmje-coi) | Use when each author needs an ICMJE Conflict of Interest disclosure form (coi_disclosure.docx) for submission.... | Aperivue/medsci-skills |
+| [**fill-protocol**](https://github.com/Aperivue/medsci-skills/tree/main/skills/fill-protocol) | Use when an institutional Word form (.doc/.docx IRB protocol, ethics application, grant template) must be filled without breaking its styles,... | Aperivue/medsci-skills |
+| [**find-cohort-gap**](https://github.com/Aperivue/medsci-skills/tree/main/skills/find-cohort-gap) | Use when looking for research topics a longitudinal cohort database can answer (NHIS, UK Biobank, an institutional EMR or registry).... | Aperivue/medsci-skills |
+| [**find-journal**](https://github.com/Aperivue/medsci-skills/tree/main/skills/find-journal) | Use when choosing where to submit a manuscript. Matches the abstract against curated journal profiles and returns ranked picks with scope fit,... | Aperivue/medsci-skills |
+| [**fulltext-retrieval**](https://github.com/Aperivue/medsci-skills/tree/main/skills/fulltext-retrieval) | Use when you need full-text PDFs for a list of DOIs, such as a meta-analysis screening set. Batch-downloads open-access copies via Unpaywall, PMC,... | Aperivue/medsci-skills |
+| [**generate-codebook**](https://github.com/Aperivue/medsci-skills/tree/main/skills/generate-codebook) | Use when a tabular dataset (CSV, Excel, Parquet, Stata, SAS) needs a data dictionary. Profiles every variable (type, levels, range,... | Aperivue/medsci-skills |
+| [**grant-builder**](https://github.com/Aperivue/medsci-skills/tree/main/skills/grant-builder) | Use when drafting a grant or challenge proposal for a radiology or medical AI project, including a Korean government industry-academia plan.... | Aperivue/medsci-skills |
+| [**humanize**](https://github.com/Aperivue/medsci-skills/tree/main/skills/humanize) | Use when a manuscript or response-to-reviewers letter reads as AI-written. Scans for 27 AI writing patterns and rewrites flagged passages,... | Aperivue/medsci-skills |
+| [**imaging-data**](https://github.com/Aperivue/medsci-skills/tree/main/skills/imaging-data) | Use when preparing a medical-imaging dataset (DICOM/NIfTI) for modelling. Profiles spacing, orientation, intensity, label integrity,... | Aperivue/medsci-skills |
+| [**intake-project**](https://github.com/Aperivue/medsci-skills/tree/main/skills/intake-project) | Use when starting or inheriting a radiology research project and need to know what it is. Classifies the project type,... | Aperivue/medsci-skills |
+| [**lit-sync**](https://github.com/Aperivue/medsci-skills/tree/main/skills/lit-sync) | Use when references (a .bib from /search-lit, a DOI/PMID list or a PDF folder) should land in Zotero and keep the manuscript refs.bib current.... | Aperivue/medsci-skills |
+| [**ma-scout**](https://github.com/Aperivue/medsci-skills/tree/main/skills/ma-scout) | Use when looking for a meta-analysis topic before any protocol exists. Starts from a professor's publication profile or from a clinical question,... | Aperivue/medsci-skills |
+| [**make-figures**](https://github.com/Aperivue/medsci-skills/tree/main/skills/make-figures) | Use when a paper needs publication-ready figures or a visual abstract. Makes ROC, forest, calibration, Kaplan-Meier and Bland-Altman plots,... | Aperivue/medsci-skills |
+| [**manage-project**](https://github.com/Aperivue/medsci-skills/tree/main/skills/manage-project) | Use when managing a manuscript project over time. Scaffolds the project structure, tracks writing progress across phases,... | Aperivue/medsci-skills |
+| [**manage-refs**](https://github.com/Aperivue/medsci-skills/tree/main/skills/manage-refs) | Use when references must be written, rendered or converted. Checks [@key] citation keys, renders the reference list with a journal CSL via pandoc,... | Aperivue/medsci-skills |
+| [**meta-analysis**](https://github.com/Aperivue/medsci-skills/tree/main/skills/meta-analysis) | Use when running a systematic review and meta-analysis, DTA or intervention. Covers PROSPERO protocol, search, screening, extraction,... | Aperivue/medsci-skills |
+| [**mllm-eval**](https://github.com/Aperivue/medsci-skills/tree/main/skills/mllm-eval) | Use when designing or auditing how an LLM or multimodal LLM is evaluated on a clinical task (report generation, VQA, text extraction).... | Aperivue/medsci-skills |
+| [**model-assessment**](https://github.com/Aperivue/medsci-skills/tree/main/skills/model-assessment) | Use when validating or evaluating a trained medical-imaging model. Audits split leakage and validation design,... | Aperivue/medsci-skills |
+| [**model-card**](https://github.com/Aperivue/medsci-skills/tree/main/skills/model-card) | Use when a trained medical-imaging model needs its documentation. Fills a Model Card and a Datasheet for its dataset from facts you supply,... | Aperivue/medsci-skills |
+| [**model-evaluation**](https://github.com/Aperivue/medsci-skills/tree/main/skills/model-evaluation) | Renamed to /model-assessment in v6 (removed in v7). | Aperivue/medsci-skills |
+| [**model-scaffold**](https://github.com/Aperivue/medsci-skills/tree/main/skills/model-scaffold) | Use when you need a runnable PyTorch training repo for a medical-imaging task (segmentation, classification, detection, synthesis, self-supervised,... | Aperivue/medsci-skills |
+| [**model-selection**](https://github.com/Aperivue/medsci-skills/tree/main/skills/model-selection) | Use when choosing the model for a medical-imaging study. Picks a paper-grounded architecture family (CNN/ViT, U-Net/nnU-Net, detection,... | Aperivue/medsci-skills |
+| [**model-sourcing**](https://github.com/Aperivue/medsci-skills/tree/main/skills/model-sourcing) | Renamed to /model-selection in v6 (removed in v7). | Aperivue/medsci-skills |
+| [**model-validation**](https://github.com/Aperivue/medsci-skills/tree/main/skills/model-validation) | Renamed to /model-assessment in v6 (removed in v7). | Aperivue/medsci-skills |
+| [**obsidian-paper-vault**](https://github.com/Aperivue/medsci-skills/tree/main/skills/obsidian-paper-vault) | Use when turning research papers into Obsidian notes, even if Obsidian is not named,... | Aperivue/medsci-skills |
+| [**orchestrate**](https://github.com/Aperivue/medsci-skills/tree/main/skills/orchestrate) | Use when the user describes a research goal without naming a skill, or the task spans several skills. Classifies the request,... | Aperivue/medsci-skills |
+| [**peer-review**](https://github.com/Aperivue/medsci-skills/tree/main/skills/peer-review) | Use when reviewing someone else's manuscript for a journal, such as after a review invitation or for a revised R1/R2 version. Drafts a structured,... | Aperivue/medsci-skills |
+| [**polish-language**](https://github.com/Aperivue/medsci-skills/tree/main/skills/polish-language) | Use when a manuscript needs a copy-edit for consistency and non-native English clarity. Flags abbreviation, US/UK spelling, en-dash range, P/p,... | Aperivue/medsci-skills |
+| [**preprocess-imaging**](https://github.com/Aperivue/medsci-skills/tree/main/skills/preprocess-imaging) | Renamed to /imaging-data in v6 (removed in v7). | Aperivue/medsci-skills |
+| [**present-paper**](https://github.com/Aperivue/medsci-skills/tree/main/skills/present-paper) | Use when preparing an academic talk such as a journal club, grand rounds, seminar, conference presentation, or lecture/teaching deck.... | Aperivue/medsci-skills |
+| [**profile-imaging**](https://github.com/Aperivue/medsci-skills/tree/main/skills/profile-imaging) | Renamed to /imaging-data in v6 (removed in v7). | Aperivue/medsci-skills |
+| [**publish-skill**](https://github.com/Aperivue/medsci-skills/tree/main/skills/publish-skill) | Use when turning a personal agent skill into an open-source, distributable one. Runs a PII audit, generalizes personal details,... | Aperivue/medsci-skills |
+| [**radiomics-ml**](https://github.com/Aperivue/medsci-skills/tree/main/skills/radiomics-ml) | Use when building or auditing a radiomics or tabular clinical-ML prediction model with a classical learner (LASSO, SVM, random forest,... | Aperivue/medsci-skills |
+| [**render-pdf-doc**](https://github.com/Aperivue/medsci-skills/tree/main/skills/render-pdf-doc) | Use when rendering a Markdown document (English or Korean) such as a proposal, IRB cover letter,... | Aperivue/medsci-skills |
+| [**replicate-study**](https://github.com/Aperivue/medsci-skills/tree/main/skills/replicate-study) | Use when applying a published cohort study's methodology to a different database. Extracts the design from the source paper,... | Aperivue/medsci-skills |
+| [**review-paper**](https://github.com/Aperivue/medsci-skills/tree/main/skills/review-paper) | Use when writing a literature review article (narrative, scoping PRISMA-ScR or systematic).... | Aperivue/medsci-skills |
+| [**revise**](https://github.com/Aperivue/medsci-skills/tree/main/skills/revise) | Use when a manuscript comes back with reviewer or editor comments. Numbers every comment, classifies it MAJOR/MINOR/REBUTTAL,... | Aperivue/medsci-skills |
+| [**search-lit**](https://github.com/Aperivue/medsci-skills/tree/main/skills/search-lit) | Use when finding papers or building a reference list. Searches PubMed, Semantic Scholar and bioRxiv/medRxiv,... | Aperivue/medsci-skills |
+| [**self-review**](https://github.com/Aperivue/medsci-skills/tree/main/skills/self-review) | Use when checking your own manuscript before submission from a reviewer's perspective. Returns anticipated Major/Minor comments with fixes,... | Aperivue/medsci-skills |
+| [**setup-medsci**](https://github.com/Aperivue/medsci-skills/tree/main/skills/setup-medsci) | Use when a skill fails for a missing tool or the environment needs checking. Diagnoses Python, R, Node, Claude Code, Git,... | Aperivue/medsci-skills |
+| [**sync-submission**](https://github.com/Aperivue/medsci-skills/tree/main/skills/sync-submission) | Use when building, auditing or freezing a journal submission package from the canonical manuscript.... | Aperivue/medsci-skills |
+| [**uncertainty-imaging**](https://github.com/Aperivue/medsci-skills/tree/main/skills/uncertainty-imaging) | Renamed to /model-assessment in v6 (removed in v7). | Aperivue/medsci-skills |
+| [**verify-refs**](https://github.com/Aperivue/medsci-skills/tree/main/skills/verify-refs) | Use when checking whether a manuscript's references are real. Audits each citation against PubMed and CrossRef,... | Aperivue/medsci-skills |
+| [**version-dataset**](https://github.com/Aperivue/medsci-skills/tree/main/skills/version-dataset) | Use when you must prove an analysis ran on the intended data or lock a dataset version. Builds a deterministic content-hash manifest (file SHA-256,... | Aperivue/medsci-skills |
+| [**write-paper**](https://github.com/Aperivue/medsci-skills/tree/main/skills/write-paper) | Use when drafting a medical research manuscript or any IMRAD section.... | Aperivue/medsci-skills |
+| [**write-protocol**](https://github.com/Aperivue/medsci-skills/tree/main/skills/write-protocol) | Use when drafting an IRB or ethics research protocol. Writes Background, Study Design,... | Aperivue/medsci-skills |
 
 ### 知识管理 / Obsidian
 
@@ -549,6 +615,10 @@ bash setup.sh        # Linux / macOS（Windows 用 setup.ps1）
 | [**writing-rules**](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/hookify/skills/writing-rules) | This skill should be used when the user asks to "create a hookify rule", "write a hook rule", "configure hookify", "add a hookify rule",... | anthropics/claude-plugins-official |
 | [**session-report**](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/session-report/skills/session-report) | Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills,... | anthropics/claude-plugins-official |
 | [**skill-creator**](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator/skills/skill-creator) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit,... | anthropics/claude-plugins-official |
+| [**drawio-reconstruction**](https://github.com/HKUSTDial/Supervisor-Skills/tree/main/skills/drawio-reconstruction) | Rebuild reference images (research figures, architecture diagrams, slides,... | HKUSTDial/Supervisor-Skills |
+| [**get-prompt-from-image**](https://github.com/wuyoscar/GPT-Image2-Skill/tree/main/skills/get-prompt-from-image) | Analyze user-provided reference images and reverse-engineer high-fidelity AI image-generation prompts. Use when the user asks to recreate, imitate,... | wuyoscar/GPT-Image2-Skill |
+| [**gpt-image**](https://github.com/wuyoscar/GPT-Image2-Skill/tree/main/skills/gpt-image) | Generate or edit images through the packaged CLI and Reference Gallery, defaulting to GPT Image 2.6 Flare. Use for posters, typography,... | wuyoscar/GPT-Image2-Skill |
+| [**lieflat-charts**](https://github.com/larashero3-dotcom/lieflat-charts) | 一套模板驱动的数据可视化、PPT 演示与整页报告生成 skill，既能严格从 Lupi、Basics、Glance、Maps 与 Interactive gallery 的真实实现生成 HTML 图表，也能从 Presentation Mode 生成 HTML/PDF 演示，或从报告模板生成整... | larashero3-dotcom/lieflat-charts |
 
 ### 自定义 Skills（无公开源）
 

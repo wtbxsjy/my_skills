@@ -115,11 +115,14 @@ PLUGIN_NS_CAT = {
     'scientific-agent-skills': SCI_TITLE,
 }
 FRONTEND = ['frontend-design','frontend-dev','fullstack-dev','taste-skill','taste-skill-v1','gpt-tasteskill','brandkit','brutalist-skill','minimalist-skill','output-skill','soft-skill','redesign-skill','stitch-skill','imagegen-frontend-mobile','imagegen-frontend-web','image-to-code-skill','frontend-slides','guizang-ppt-skill']
-CHART = ['ggplot2-pub','diagram-design','fireworks-tech-graph','architecture-diagram-generator','excalidraw-diagram-generator','lieflat-charts','drawio-reconstruction']
+CHART = ['ggplot2-pub','diagram-design','fireworks-tech-graph','architecture-diagram-generator','excalidraw-diagram-generator',('lieflat-charts','drawio-reconstruction','gpt-image','get-prompt-from-image')]
 OFFICE = ['pptx-generator','ppt-master','minimax-docx','minimax-pdf','minimax-xlsx','gif-sticker-maker']
 KNOWLEDGE = ['defuddle','json-canvas','obsidian-bases','obsidian-cli','obsidian-markdown','ima-skill','kb-ops']
 META = ['skill-creator','writing-rules','credentials','uv','find-skills','score','travel-planner','eli5']
 LJG = ['ljg-blind','ljg-book','ljg-card','ljg-classic','ljg-constraint','ljg-invest','ljg-is','ljg-learn','ljg-paper','ljg-explain','ljg-present','ljg-push','ljg-qa','ljg-rank','ljg-read','ljg-relationship','ljg-roundtable','ljg-structure','ljg-think','ljg-word','ljg-writes']
+
+MEDSCI = ['academic-aio','add-journal','analyze-stats','architecture-zoo','author-strategy','batch-cohort','calc-sample-size','check-reporting','clean-data','contribute','cross-national','define-variables','deidentify','design-ai-benchmarking','design-study','explainability','fill-icmje-coi','fill-protocol','find-cohort-gap','find-journal','fulltext-retrieval','generate-codebook','grant-builder','humanize','imaging-data','intake-project','lit-sync','ma-scout','make-figures','manage-project','manage-refs','meta-analysis','mllm-eval','model-assessment','model-card','model-evaluation','model-scaffold','model-selection','model-sourcing','model-validation','obsidian-paper-vault','orchestrate','peer-review','polish-language','preprocess-imaging','present-paper','profile-imaging','publish-skill','radiomics-ml','render-pdf-doc','replicate-study','review-paper','revise','search-lit','self-review','setup-medsci','sync-submission','uncertainty-imaging','verify-refs','version-dataset','write-paper','write-protocol']
+MEDSCI_TITLE = '医学研究 Agent Skills（medsci-skills）'
 
 ACADEMIC = ['literature-review','paper-abstract','paper-anchor','paper-daily','paper-disclose','paper-doctor','paper-draft','paper-figure','paper-help','paper-import','paper-init','paper-logic','paper-method','paper-outline','paper-plot','paper-proposal','paper-review','paper-revise','paper-screen','paper-search','paper-style','paper-submit','paper-topic','paper-typeset','paper-verify','benchmark-paper-template','deep-research','figure-designer','idea-evaluator','intro-drafter','paper-polish','paper-writer','pre-submission-reviewer','rebuttal-guidance','tech-paper-template','vibe-research-workflow','paper-knowledge-online']
 
@@ -135,6 +138,7 @@ CATS = [
     ('图表 / 可视化', CHART),
     ('文档 / 办公', OFFICE),
     ('学术写作 / 文献综述', ACADEMIC),
+    (MEDSCI_TITLE, MEDSCI),
     ('知识管理 / Obsidian', KNOWLEDGE),
     ('个人技能集（ljg-*）', LJG),
     ('Meta / 效率工具', META),

@@ -427,3 +427,67 @@ skills/drawio-reconstruction|https://github.com/HKUSTDial/Supervisor-Skills.git|
 skills/notion-media-upload|CUSTOM|CUSTOM|CUSTOM|Notion 多工作空间 MCP 接入 + 本地图片/PDF 上传（multipart 文件上传 API）
 skills/r-mizu|https://github.com/shikokuchuo/mizu.git|main|inst/skills/r-mizu|R 同机异步/并行共享内存（mizu 包自带原生 skill，MIT）
 skills/eli5|https://github.com/wtbxsjy/ELI5.git|main|skills/eli5|MIT；单文件 skill（SKILL.md），上游 eli5-workspace/ 为评测工具不入库
+skills/academic-aio|https://github.com/Aperivue/medsci-skills.git|main|skills/academic-aio|医学研究 agent skills（MIT）
+skills/add-journal|https://github.com/Aperivue/medsci-skills.git|main|skills/add-journal|医学研究 agent skills（MIT）
+skills/analyze-stats|https://github.com/Aperivue/medsci-skills.git|main|skills/analyze-stats|医学研究 agent skills（MIT）
+skills/architecture-zoo|https://github.com/Aperivue/medsci-skills.git|main|skills/architecture-zoo|医学研究 agent skills（MIT）
+skills/author-strategy|https://github.com/Aperivue/medsci-skills.git|main|skills/author-strategy|医学研究 agent skills（MIT）
+skills/batch-cohort|https://github.com/Aperivue/medsci-skills.git|main|skills/batch-cohort|医学研究 agent skills（MIT）
+skills/calc-sample-size|https://github.com/Aperivue/medsci-skills.git|main|skills/calc-sample-size|医学研究 agent skills（MIT）
+skills/check-reporting|https://github.com/Aperivue/medsci-skills.git|main|skills/check-reporting|医学研究 agent skills（MIT）
+skills/clean-data|https://github.com/Aperivue/medsci-skills.git|main|skills/clean-data|医学研究 agent skills（MIT）
+skills/contribute|https://github.com/Aperivue/medsci-skills.git|main|skills/contribute|医学研究 agent skills（MIT）
+skills/cross-national|https://github.com/Aperivue/medsci-skills.git|main|skills/cross-national|医学研究 agent skills（MIT）
+skills/define-variables|https://github.com/Aperivue/medsci-skills.git|main|skills/define-variables|医学研究 agent skills（MIT）
+skills/deidentify|https://github.com/Aperivue/medsci-skills.git|main|skills/deidentify|医学研究 agent skills（MIT）
+skills/design-ai-benchmarking|https://github.com/Aperivue/medsci-skills.git|main|skills/design-ai-benchmarking|医学研究 agent skills（MIT）
+skills/design-study|https://github.com/Aperivue/medsci-skills.git|main|skills/design-study|医学研究 agent skills（MIT）
+skills/explainability|https://github.com/Aperivue/medsci-skills.git|main|skills/explainability|医学研究 agent skills（MIT）
+skills/fill-icmje-coi|https://github.com/Aperivue/medsci-skills.git|main|skills/fill-icmje-coi|医学研究 agent skills（MIT）
+skills/fill-protocol|https://github.com/Aperivue/medsci-skills.git|main|skills/fill-protocol|医学研究 agent skills（MIT）
+skills/find-cohort-gap|https://github.com/Aperivue/medsci-skills.git|main|skills/find-cohort-gap|医学研究 agent skills（MIT）
+skills/find-journal|https://github.com/Aperivue/medsci-skills.git|main|skills/find-journal|医学研究 agent skills（MIT）
+skills/fulltext-retrieval|https://github.com/Aperivue/medsci-skills.git|main|skills/fulltext-retrieval|医学研究 agent skills（MIT）
+skills/generate-codebook|https://github.com/Aperivue/medsci-skills.git|main|skills/generate-codebook|医学研究 agent skills（MIT）
+skills/grant-builder|https://github.com/Aperivue/medsci-skills.git|main|skills/grant-builder|医学研究 agent skills（MIT）
+skills/humanize|https://github.com/Aperivue/medsci-skills.git|main|skills/humanize|医学研究 agent skills（MIT）
+skills/imaging-data|https://github.com/Aperivue/medsci-skills.git|main|skills/imaging-data|医学研究 agent skills（MIT）
+skills/intake-project|https://github.com/Aperivue/medsci-skills.git|main|skills/intake-project|医学研究 agent skills（MIT）
+skills/lit-sync|https://github.com/Aperivue/medsci-skills.git|main|skills/lit-sync|医学研究 agent skills（MIT）
+skills/ma-scout|https://github.com/Aperivue/medsci-skills.git|main|skills/ma-scout|医学研究 agent skills（MIT）
+skills/make-figures|https://github.com/Aperivue/medsci-skills.git|main|skills/make-figures|医学研究 agent skills（MIT）
+skills/manage-project|https://github.com/Aperivue/medsci-skills.git|main|skills/manage-project|医学研究 agent skills（MIT）
+skills/manage-refs|https://github.com/Aperivue/medsci-skills.git|main|skills/manage-refs|医学研究 agent skills（MIT）
+skills/meta-analysis|https://github.com/Aperivue/medsci-skills.git|main|skills/meta-analysis|医学研究 agent skills（MIT）
+skills/mllm-eval|https://github.com/Aperivue/medsci-skills.git|main|skills/mllm-eval|医学研究 agent skills（MIT）
+skills/model-assessment|https://github.com/Aperivue/medsci-skills.git|main|skills/model-assessment|医学研究 agent skills（MIT）
+skills/model-card|https://github.com/Aperivue/medsci-skills.git|main|skills/model-card|医学研究 agent skills（MIT）
+skills/model-evaluation|https://github.com/Aperivue/medsci-skills.git|main|skills/model-evaluation|医学研究 agent skills（MIT）
+skills/model-scaffold|https://github.com/Aperivue/medsci-skills.git|main|skills/model-scaffold|医学研究 agent skills（MIT）
+skills/model-selection|https://github.com/Aperivue/medsci-skills.git|main|skills/model-selection|医学研究 agent skills（MIT）
+skills/model-sourcing|https://github.com/Aperivue/medsci-skills.git|main|skills/model-sourcing|医学研究 agent skills（MIT）
+skills/model-validation|https://github.com/Aperivue/medsci-skills.git|main|skills/model-validation|医学研究 agent skills（MIT）
+skills/obsidian-paper-vault|https://github.com/Aperivue/medsci-skills.git|main|skills/obsidian-paper-vault|医学研究 agent skills（MIT）
+skills/orchestrate|https://github.com/Aperivue/medsci-skills.git|main|skills/orchestrate|医学研究 agent skills（MIT）
+skills/peer-review|https://github.com/Aperivue/medsci-skills.git|main|skills/peer-review|医学研究 agent skills（MIT）
+skills/polish-language|https://github.com/Aperivue/medsci-skills.git|main|skills/polish-language|医学研究 agent skills（MIT）
+skills/preprocess-imaging|https://github.com/Aperivue/medsci-skills.git|main|skills/preprocess-imaging|医学研究 agent skills（MIT）
+skills/present-paper|https://github.com/Aperivue/medsci-skills.git|main|skills/present-paper|医学研究 agent skills（MIT）
+skills/profile-imaging|https://github.com/Aperivue/medsci-skills.git|main|skills/profile-imaging|医学研究 agent skills（MIT）
+skills/publish-skill|https://github.com/Aperivue/medsci-skills.git|main|skills/publish-skill|医学研究 agent skills（MIT）
+skills/radiomics-ml|https://github.com/Aperivue/medsci-skills.git|main|skills/radiomics-ml|医学研究 agent skills（MIT）
+skills/render-pdf-doc|https://github.com/Aperivue/medsci-skills.git|main|skills/render-pdf-doc|医学研究 agent skills（MIT）
+skills/replicate-study|https://github.com/Aperivue/medsci-skills.git|main|skills/replicate-study|医学研究 agent skills（MIT）
+skills/review-paper|https://github.com/Aperivue/medsci-skills.git|main|skills/review-paper|医学研究 agent skills（MIT）
+skills/revise|https://github.com/Aperivue/medsci-skills.git|main|skills/revise|医学研究 agent skills（MIT）
+skills/search-lit|https://github.com/Aperivue/medsci-skills.git|main|skills/search-lit|医学研究 agent skills（MIT）
+skills/self-review|https://github.com/Aperivue/medsci-skills.git|main|skills/self-review|医学研究 agent skills（MIT）
+skills/setup-medsci|https://github.com/Aperivue/medsci-skills.git|main|skills/setup-medsci|医学研究 agent skills（MIT）
+skills/sync-submission|https://github.com/Aperivue/medsci-skills.git|main|skills/sync-submission|医学研究 agent skills（MIT）
+skills/uncertainty-imaging|https://github.com/Aperivue/medsci-skills.git|main|skills/uncertainty-imaging|医学研究 agent skills（MIT）
+skills/verify-refs|https://github.com/Aperivue/medsci-skills.git|main|skills/verify-refs|医学研究 agent skills（MIT）
+skills/version-dataset|https://github.com/Aperivue/medsci-skills.git|main|skills/version-dataset|医学研究 agent skills（MIT）
+skills/write-paper|https://github.com/Aperivue/medsci-skills.git|main|skills/write-paper|医学研究 agent skills（MIT）
+skills/write-protocol|https://github.com/Aperivue/medsci-skills.git|main|skills/write-protocol|医学研究 agent skills（MIT）
+skills/gpt-image|https://github.com/wuyoscar/GPT-Image2-Skill.git|main|skills/gpt-image|OpenAI GPT Image 生成/编辑 CLI + 提示词库（MIT）
+skills/get-prompt-from-image|https://github.com/wuyoscar/GPT-Image2-Skill.git|main|skills/get-prompt-from-image|从图片反推提示词（MIT）

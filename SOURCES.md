@@ -644,6 +644,80 @@
 |---|---|---|---|
 | `skills/eli5` | `main` | `skills/eli5` | MIT；单文件 skill（SKILL.md），上游 eli5-workspace/ 为评测工具不入库 |
 
+### https://github.com/Aperivue/medsci-skills
+
+| 本仓库目录 | 上游分支 | 上游路径 | 备注 |
+|---|---|---|---|
+| `skills/academic-aio` | `main` | `skills/academic-aio` | 医学研究 agent skills（MIT） |
+| `skills/add-journal` | `main` | `skills/add-journal` | 医学研究 agent skills（MIT） |
+| `skills/analyze-stats` | `main` | `skills/analyze-stats` | 医学研究 agent skills（MIT） |
+| `skills/architecture-zoo` | `main` | `skills/architecture-zoo` | 医学研究 agent skills（MIT） |
+| `skills/author-strategy` | `main` | `skills/author-strategy` | 医学研究 agent skills（MIT） |
+| `skills/batch-cohort` | `main` | `skills/batch-cohort` | 医学研究 agent skills（MIT） |
+| `skills/calc-sample-size` | `main` | `skills/calc-sample-size` | 医学研究 agent skills（MIT） |
+| `skills/check-reporting` | `main` | `skills/check-reporting` | 医学研究 agent skills（MIT） |
+| `skills/clean-data` | `main` | `skills/clean-data` | 医学研究 agent skills（MIT） |
+| `skills/contribute` | `main` | `skills/contribute` | 医学研究 agent skills（MIT） |
+| `skills/cross-national` | `main` | `skills/cross-national` | 医学研究 agent skills（MIT） |
+| `skills/define-variables` | `main` | `skills/define-variables` | 医学研究 agent skills（MIT） |
+| `skills/deidentify` | `main` | `skills/deidentify` | 医学研究 agent skills（MIT） |
+| `skills/design-ai-benchmarking` | `main` | `skills/design-ai-benchmarking` | 医学研究 agent skills（MIT） |
+| `skills/design-study` | `main` | `skills/design-study` | 医学研究 agent skills（MIT） |
+| `skills/explainability` | `main` | `skills/explainability` | 医学研究 agent skills（MIT） |
+| `skills/fill-icmje-coi` | `main` | `skills/fill-icmje-coi` | 医学研究 agent skills（MIT） |
+| `skills/fill-protocol` | `main` | `skills/fill-protocol` | 医学研究 agent skills（MIT） |
+| `skills/find-cohort-gap` | `main` | `skills/find-cohort-gap` | 医学研究 agent skills（MIT） |
+| `skills/find-journal` | `main` | `skills/find-journal` | 医学研究 agent skills（MIT） |
+| `skills/fulltext-retrieval` | `main` | `skills/fulltext-retrieval` | 医学研究 agent skills（MIT） |
+| `skills/generate-codebook` | `main` | `skills/generate-codebook` | 医学研究 agent skills（MIT） |
+| `skills/grant-builder` | `main` | `skills/grant-builder` | 医学研究 agent skills（MIT） |
+| `skills/humanize` | `main` | `skills/humanize` | 医学研究 agent skills（MIT） |
+| `skills/imaging-data` | `main` | `skills/imaging-data` | 医学研究 agent skills（MIT） |
+| `skills/intake-project` | `main` | `skills/intake-project` | 医学研究 agent skills（MIT） |
+| `skills/lit-sync` | `main` | `skills/lit-sync` | 医学研究 agent skills（MIT） |
+| `skills/ma-scout` | `main` | `skills/ma-scout` | 医学研究 agent skills（MIT） |
+| `skills/make-figures` | `main` | `skills/make-figures` | 医学研究 agent skills（MIT） |
+| `skills/manage-project` | `main` | `skills/manage-project` | 医学研究 agent skills（MIT） |
+| `skills/manage-refs` | `main` | `skills/manage-refs` | 医学研究 agent skills（MIT） |
+| `skills/meta-analysis` | `main` | `skills/meta-analysis` | 医学研究 agent skills（MIT） |
+| `skills/mllm-eval` | `main` | `skills/mllm-eval` | 医学研究 agent skills（MIT） |
+| `skills/model-assessment` | `main` | `skills/model-assessment` | 医学研究 agent skills（MIT） |
+| `skills/model-card` | `main` | `skills/model-card` | 医学研究 agent skills（MIT） |
+| `skills/model-evaluation` | `main` | `skills/model-evaluation` | 医学研究 agent skills（MIT） |
+| `skills/model-scaffold` | `main` | `skills/model-scaffold` | 医学研究 agent skills（MIT） |
+| `skills/model-selection` | `main` | `skills/model-selection` | 医学研究 agent skills（MIT） |
+| `skills/model-sourcing` | `main` | `skills/model-sourcing` | 医学研究 agent skills（MIT） |
+| `skills/model-validation` | `main` | `skills/model-validation` | 医学研究 agent skills（MIT） |
+| `skills/obsidian-paper-vault` | `main` | `skills/obsidian-paper-vault` | 医学研究 agent skills（MIT） |
+| `skills/orchestrate` | `main` | `skills/orchestrate` | 医学研究 agent skills（MIT） |
+| `skills/peer-review` | `main` | `skills/peer-review` | 医学研究 agent skills（MIT） |
+| `skills/polish-language` | `main` | `skills/polish-language` | 医学研究 agent skills（MIT） |
+| `skills/preprocess-imaging` | `main` | `skills/preprocess-imaging` | 医学研究 agent skills（MIT） |
+| `skills/present-paper` | `main` | `skills/present-paper` | 医学研究 agent skills（MIT） |
+| `skills/profile-imaging` | `main` | `skills/profile-imaging` | 医学研究 agent skills（MIT） |
+| `skills/publish-skill` | `main` | `skills/publish-skill` | 医学研究 agent skills（MIT） |
+| `skills/radiomics-ml` | `main` | `skills/radiomics-ml` | 医学研究 agent skills（MIT） |
+| `skills/render-pdf-doc` | `main` | `skills/render-pdf-doc` | 医学研究 agent skills（MIT） |
+| `skills/replicate-study` | `main` | `skills/replicate-study` | 医学研究 agent skills（MIT） |
+| `skills/review-paper` | `main` | `skills/review-paper` | 医学研究 agent skills（MIT） |
+| `skills/revise` | `main` | `skills/revise` | 医学研究 agent skills（MIT） |
+| `skills/search-lit` | `main` | `skills/search-lit` | 医学研究 agent skills（MIT） |
+| `skills/self-review` | `main` | `skills/self-review` | 医学研究 agent skills（MIT） |
+| `skills/setup-medsci` | `main` | `skills/setup-medsci` | 医学研究 agent skills（MIT） |
+| `skills/sync-submission` | `main` | `skills/sync-submission` | 医学研究 agent skills（MIT） |
+| `skills/uncertainty-imaging` | `main` | `skills/uncertainty-imaging` | 医学研究 agent skills（MIT） |
+| `skills/verify-refs` | `main` | `skills/verify-refs` | 医学研究 agent skills（MIT） |
+| `skills/version-dataset` | `main` | `skills/version-dataset` | 医学研究 agent skills（MIT） |
+| `skills/write-paper` | `main` | `skills/write-paper` | 医学研究 agent skills（MIT） |
+| `skills/write-protocol` | `main` | `skills/write-protocol` | 医学研究 agent skills（MIT） |
+
+### https://github.com/wuyoscar/GPT-Image2-Skill
+
+| 本仓库目录 | 上游分支 | 上游路径 | 备注 |
+|---|---|---|---|
+| `skills/gpt-image` | `main` | `skills/gpt-image` | OpenAI GPT Image 生成/编辑 CLI + 提示词库（MIT） |
+| `skills/get-prompt-from-image` | `main` | `skills/get-prompt-from-image` | 从图片反推提示词（MIT） |
+
 ## 自定义 Skill（无公开源，不参与自动更新）
 
 | Skill | 说明 |
