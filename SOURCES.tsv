@@ -491,3 +491,4 @@ skills/write-paper|https://github.com/Aperivue/medsci-skills.git|main|skills/wri
 skills/write-protocol|https://github.com/Aperivue/medsci-skills.git|main|skills/write-protocol|医学研究 agent skills（MIT）
 skills/gpt-image|https://github.com/wuyoscar/GPT-Image2-Skill.git|main|skills/gpt-image|OpenAI GPT Image 生成/编辑 CLI + 提示词库（MIT）
 skills/get-prompt-from-image|https://github.com/wuyoscar/GPT-Image2-Skill.git|main|skills/get-prompt-from-image|从图片反推提示词（MIT）
+skills/protein-atlas|https://github.com/MannLabs/protein-atlas-skill.git|main|protein-atlas|Human Protein Atlas 本地 DuckDB 快照查询（Apache-2.0；许可证见 licenses/）

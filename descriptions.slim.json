@@ -160,6 +160,10 @@
    "orig": "aca50e91b581b92c",
    "slim": "Pre-submission review of a technical paper across logic, writing details, grammar, LaTeX and figures with CRITICAL/MAJOR/MINOR severity; flags AI-tone words and em-dash misuse. Use for 'review/audit/proofread this paper' or near a deadline."
   },
+  "skills/protein-atlas": {
+   "orig": "78a2c3ece624d4ad",
+   "slim": "Query the Human Protein Atlas (HPA) from a local DuckDB snapshot. Use for tissue or cell-type protein expression and enrichment, DVP and bulk MS proteomics, subcellular location, blood concentrations, and comparisons with RNA or antibody (IHC) evidence."
+  },
   "skills/protein-sequence-msa": {
    "orig": "eea6de74e0226ac6",
    "slim": "Align protein sequences with EBI Clustal Omega (up to 4000 sequences, 4 MB): assess similarity, domain and residue conservation. Not for searching homologues (MMseqs2/BLAST), DNA/RNA, structural alignment (Foldseek/PyMOL) or a single sequence."

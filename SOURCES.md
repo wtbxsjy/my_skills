@@ -718,6 +718,12 @@
 | `skills/gpt-image` | `main` | `skills/gpt-image` | OpenAI GPT Image 生成/编辑 CLI + 提示词库（MIT） |
 | `skills/get-prompt-from-image` | `main` | `skills/get-prompt-from-image` | 从图片反推提示词（MIT） |
 
+### https://github.com/MannLabs/protein-atlas-skill
+
+| 本仓库目录 | 上游分支 | 上游路径 | 备注 |
+|---|---|---|---|
+| `skills/protein-atlas` | `main` | `protein-atlas` | Human Protein Atlas 本地 DuckDB 快照查询（Apache-2.0；许可证见 licenses/） |
+
 ## 自定义 Skill（无公开源，不参与自动更新）
 
 | Skill | 说明 |
